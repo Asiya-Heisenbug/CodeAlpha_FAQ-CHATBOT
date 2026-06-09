@@ -2,9 +2,8 @@
 
 
 
-<p align="center">
-  <img src="https://wallpaperaccess.com/full/84531.jpg](https://i.pinimg.com/736x/7c/0b/22/7c0b22d5880cde8f4d04128e0ceed279.jpg" width="800"/>
-</p>
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/859da54e-a9e9-4660-9ab8-b7ea84589406" />
+
 
 ## 📌 Overview
 This project is a visually engaging and interactive website based on **Demon Slayer: Kimetsu no Yaiba (Season 1)**.  
